@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BrightEdge Tech</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+  <div class="container nav-flex">
+    <h2 class="logo">BrightEdge Tech</h2>
+    <div>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container">
+    <h1>Premium Tech & Design Solutions</h1>
+    <p>We build websites, apps, games and automation systems for businesses.</p>
+    <a href="#services" class="btn">View Services</a>
+  </div>
+</header>
+
+<!-- SERVICES -->
+<section id="services" class="section dark">
+  <div class="container">
+    <h2>💻 Our Services</h2>
+
+    <div class="grid">
+
+      <div class="card" data-service="Website Development">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" class="service-img">
+        <h3>Website Development</h3>
+      </div>
+
+      <div class="card" data-service="Android & Desktop Apps">
+        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3" class="service-img">
+        <h3>Android & Desktop Apps</h3>
+      </div>
+
+      <div class="card" data-service="Game Development">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420" class="service-img">
+        <h3>Game Development</h3>
+      </div>
+
+      <div class="card" data-service="Programming & Automation">
+        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c" class="service-img">
+        <h3>Programming & Automation</h3>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div id="serviceModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h3 id="modalTitle"></h3>
+    <p id="modalDetails"></p>
+
+    <div class="carousel">
+      <button class="prev">&#10094;</button>
+      <img id="modalImg" class="modal-img">
+      <button class="next">&#10095;</button>
+    </div>
+
+    <div id="carouselDots" class="dots"></div>
+
+    <div class="modal-buttons">
+      <a href="mailto:mercychege254@gmail.com" class="btn">Email</a>
+      <a href="https://wa.me/254705689269" class="btn whatsapp">WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="container">
+    <h2>Contact</h2>
+    <p>Phone: 0705689269</p>
+    <p>Email: mercychege254@gmail.com</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 BrightEdge Tech. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
